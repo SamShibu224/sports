@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sports academy</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <!-- Header -->
+    <header>
+      <nav id="nav" class="navbar navbar-expand-lg bg-transparent">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">SPORTS ACADEMY</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              
+              <li class="nav-item">
+                <a class="nav-link" href="#">Features</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#">Gallery</a>
+              </li>
+              
+              <li class="nav-item">
+                <a class="nav-link" href="#">Faclities</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <img class="home" src="home.avif" alt="" />
+
+      <!-- Button trigger modal -->
+      <button
+        id="button"
+        type="button"
+        class="btn btn"
+        data-bs-toggle="modal"
+        data-bs-target="#exampleModal"
+      >
+        JOIN NOW
+      </button>
+
+      <!-- Modal -->
+      <div
+        class="modal fade"
+        id="exampleModal"
+        tabindex="-1"
+        aria-labelledby="exampleModalLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel">
+                PLEASE SHARE YOUR DETAILS
+              </h1>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <input class="input" type="text" placeholder="Name" /> <br />
+              <div>
+                <input class="input" type="email" placeholder="Email" />
+              </div>
+              <div><input class="input" type="tel" placeholder="Mobile" /></div>
+              <div>
+                <input class="input" type="text" placeholder="Members" />
+              </div>
+              <div>
+                <input class="input" type="text" placeholder="Messages" />
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button
+                type="button"
+                class="btn btn-secondary"
+                data-bs-dismiss="modal"
+              >
+                CLOSE
+              </button>
+              <button role="button" class="btn btn-primary">BUTTON</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <h2 class="header-h2">
+        We Beliive In Shaping<br />
+        Tommorrow's  <br />Champions
+      </h2>
+    </header>
+    <!-- Mian -->
+    <main id="main">
+      <div>
+        <h2 class="main-h2">OUR PROGRAMS/SPORTS</h2>
+      </div>
+      <div class="cards">
+        <div class="card" style="width: 18rem">
+          <img
+            height="200px"
+            src="./3f.jpeg"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">FOOTBALL</h5>
+            <p class="card-text">
+              Master passing, dribbling, and teamwork with professional coaching.
+Build stamina, discipline, and the skills to shine on the field.
+             
+            </p>
+            <a href="#" class="btn btn-primary">BOOK NOW</a>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            height="200px"
+            src="./4cr.jpeg"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">CRICKET</h5>
+            <p class="card-text">
+              Sharpen your batting, bowling, and fielding techniques.
+Gain confidence and match experience with expert guidance
+            </p>
+            <a href="#" class="btn btn-primary">BOOK NOW</a>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            height="200px"
+            src="./3ba.jpeg"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">BASKETBALL</h5>
+            <p class="card-text">
+              Learn shooting, dribbling, and strategic gameplay.
+Improve agility, teamwork, and competitive performance
+            </p>
+            <a href="#" class="btn btn-primary">BOOK NOW</a>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            height="200px"
+            src="./5at.jpeg"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">ATHLETICS</h5>
+            <p class="card-text">
+             Boost speed, endurance, and physical fitness.
+Train for track and field events with structured programs.
+            </p>
+            <a href="#" class="btn btn-primary">BOOK NOW</a>
+           
+          </div>
+        </div>
+      </div>
+      <button id="button-2" class="btn btn-primary">MORE INFO</button>
+      <h2 class="spcl">OUR ACHIEVEMENTS</h2>
+
+      <div class="pics">
+        <div id="carouselExampleCaptions" class="carousel slide">
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#carouselExampleCaptions"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleCaptions"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleCaptions"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="c5.jpg" class="d-block w-100" alt="..." />
+              <div class="carousel-caption d-none d-md-block">
+                <h5>TOURNAMENT WINS</h5>
+                <p>"Winners of the  2024 District Football Chamionship"</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="succes.png"
+                class="d-block w-100"
+                alt="..."
+              />
+              <div class="carousel-caption d-none d-md-block">
+                <h5>PLAYER SUCCES STORIES</h5>
+                <p>"10+ Players Selected For State-Level Matches"</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="g3.jpg"
+                class="d-block w-100"
+                alt="..."
+              />
+              <div class="carousel-caption d-none d-md-block">
+                <h5>ACADEMY GROWTH</h5>
+                <p>"500+ Students Trained & Growing Every Year"</p>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+      <div class="tiruvathira">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/dHH_lKKuxOI?si=3XAVGV1oO5kBhZI9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <img width="50%" src="./co.avif" alt="" />
+      </div>
+      
+      <h2 style="text-align: center; margin-top: 50px">OUR FACEILITIES</h2>
+      <div class="tour">
+        <div class="card" style="width: 18rem">
+          <img
+            style="border: 1px; padding: 20px; border-radius: 5px"
+            height="200px"
+            src="turf.jpg"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <p style="text-align: center;font-size: 20px;" class="card-text">TURF</p>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            style="border: 1px; padding: 20px; border-radius: 5px"
+            height="200px"
+            src="/gym.jpg"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <p style="text-align: center;font-size: 20px;" class="card-text">GYM</p>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            style="border: 1px; padding: 20px; border-radius: 5px"
+            height="200px"
+            src="./training.jpeg"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <p style="text-align: center;font-size: 20px;" class="card-text">TRAINING GROUNS</p>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            style="border: 1px; padding: 20px; border-radius: 5px"
+            height="200px"
+            src="/physio.avif"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <p style="text-align: center;font-size: 20px;" class="card-text">PHYSIOTHERAPY</p>
+          </div>
+        </div>
+      </div>
+      <hr style="margin-top: 50px;">
+
+      <div style="text-align: center; margin-top: 50px">
+        <h2>OUR MAIN FEATURES</h2>
+        <p
+          style="font-style: italic; font-size: 20px; color: rgb(84, 144, 228)"
+        >
+          "Where Passion Meets Success"
+        </p>
+      </div>
+
+      <div
+        style="
+          display: flex;
+          justify-content: space-evenly;
+          align-items: center;
+        "
+      >
+        <div class="card" style="width: 18rem">
+          <img
+            height="200px"
+            src="cert.png"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 style="text-align: center" class="card-title">CERTIFIED COACHES</h5>
+          </div>
+          <div style="text-align: center" class="card-body">
+            <a style="text-decoration: none" href="#" class="card-link"
+              >Learn More</a
+            >
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            height="200px"
+            src="per.jpeg"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 style="text-align: center" class="card-title">PERFORMANCE TRACKING</h5>
+          </div>
+          <div style="text-align: center" class="card-body">
+            <a style="text-decoration: none" href="#" class="card-link"
+              >Learn More</a
+            >
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            height="200px"
+            src="tout.png"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 style="text-align: center" class="card-title">TOURNAMENT EXPOSURE</h5>
+          </div>
+          <div style="text-align: center" class="card-body">
+            <a style="text-decoration: none" href="#" class="card-link"
+              >Learn More</a
+            >
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            height="200px"
+            src="glo.jpeg"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 style="text-align: center" class="card-title">GLOBAL OPPORTUNITIES</h5>
+          </div>
+          <div style="text-align: center" class="card-body">
+            <a style="text-decoration: none" href="#" class="card-link"
+              >Learn More</a
+            >
+          </div>
+        </div>
+      </div>
+      <hr style="margin-top: 50px;">
+      <p
+        style="
+          text-align: center;
+          margin-top: 50px;
+          font-size: 20px;
+          font-style: italic;
+          color: black;
+        "
+      >
+        <i class="fa-solid fa-inbox"></i> <br />
+        REVIEWS
+      </p>
+      <div
+        style="
+          display: flex;
+          justify-content: space-evenly;
+          align-items: center;
+          margin-top: 50px;
+        "
+      >
+        <div class="card" style="width: 18rem">
+          <img src="me.jpeg" class="card-img-top" alt="..." />
+          <div class="card-body">
+            <p style="text-align: center" class="card-text">
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-regular fa-star" style="color: green"></i>
+            </p>
+            <p style="text-align: center">
+             Rahul – Football Trainee
+<br />
+              "Joining this academy has been the best decision for my football career. The coaches push me to improve every day, and I feel more confident on the field"
+            </p>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img src="a.jpeg" class="card-img-top" alt="..." />
+          <div class="card-body">
+            <p style="text-align: center" class="card-text">
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-regular fa-star" style="color: green"></i>
+            </p>
+            <p style="text-align: center">
+             Ananya – Parent of a Cricket Player
+ <br />
+             "My son loves the training sessions here. The focus on discipline, teamwork, and skill development is outstanding. I’ve seen a big positive change in him."
+
+            </p>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img src="bp3.jpeg
+          " class="card-img-top" alt="..." />
+          <div class="card-body">
+            <p style="text-align: center" class="card-text">
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-regular fa-star" style="color: green"></i>
+            </p>
+            <p style="text-align: center">
+               Vikram – Basketball Player
+ <br />
+             The facilities are amazing and the training is professional. I got the chance to play in tournaments I never imagined before. Truly a game-changer!"
+
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- Footer -->
+    <footer
+      style="
+        display: flex;
+        justify-content: space-evenly;
+        margin-top: 80px;
+        background-image: linear-gradient(
+          to right,
+          rgb(208, 206, 204),
+          rgb(160, 159, 158),
+          rgb(117, 117, 117)
+        );
+      "
+    >
+      <div
+        style="
+          display: flex;
+          flex-direction: column;
+          margin-top: 30px;
+          width: 100%;
+          margin-bottom: 20px;
+        "
+      >
+        <a class="link" href=""><h3>ABOUT US</h3></a>
+        <a class="link" href="">Our Management</a>
+        <a class="link" href="">Connections</a>
+        <a class="link" href="">Annual Report</a>
+        <a class="link" href="">Our Branches</a>
+      </div>
+      <div style="width: 100%; margin-top: 60px">
+        <h3>SOCIAL MEDIA</h3>
+        <div style="margin-left: 40px; text-decoration: none">
+          <a class="link2" href=""><i class="fa-brands fa-facebook-f"></i></a>
+          <a class="link2" href=""><i class="fa-brands fa-instagram"></i></a>
+          <a class="link2" href=""><i class="fa-brands fa-twitter"></i></a>
+          <a class="link2" href=""><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <img
+          style="margin-top: 30px; border-radius: 15px"
+          width="40%"
+          src="./images/explore.avif"
+          alt=""
+        />
+      </div>
+    </footer>
+  </body>
+</html>
